@@ -134,10 +134,10 @@ Remplacer  CPUBufferSize=1h par CPUBufferSize=3h
 
 |-
 |
-(Return code of 127 is out of bounds - plugin may be missing)
+(Return code of 127 is out of bounds  plugin may be missing)
 
 |
-Dans les arguments d'une commande remplacer   '''&#039;'''   par   '''" ''' 
+Dans les arguments d'une commande remplacer   <nowiki>&#039;   par   " </nowiki> 
 
 |-
 |
