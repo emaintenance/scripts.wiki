@@ -128,13 +128,13 @@ NSClient  ERROR Could not get data for  perhaps we don t collect data this far b
 
 |
 
-Dans le fichier <nowiki>NSC.ini
+Dans le fichier <nowiki>NSC.ini</nowiki> 
 
 Remplacer  CPUBufferSize=1h par CPUBufferSize=3h
 
 |-
 |
-(Return code of 127 is out of bounds  plugin may be missing)
+Return code of 127 is out of bounds  plugin may be missing
 
 |
 Dans les arguments d'une commande remplacer   <nowiki>&#039;   par   " </nowiki> 
